@@ -1,0 +1,23 @@
+# The names the mod's SUPPORTERS menu shows (title menu -> SUPPORTERS). Copy this file to the root of
+# https://github.com/Vulpaum/Re4-Co-op-mod-update (branch main) as supporters.txt and edit it there: the mod reads
+# https://raw.githubusercontent.com/Vulpaum/Re4-Co-op-mod-update/main/supporters.txt when the menu opens, so a new name needs
+# no new release and no new download. (GitHub's raw address can take a few minutes to show a commit.)
+#
+# Format: UTF-8 text, one name per line.
+#   - a line that starts with # is a comment; empty lines are skipped
+#   - [Ko-fi] (a name in square brackets alone on its line) starts a group; the names under it belong to it, up to the next
+#     [heading]; the heading is optional (names before any heading have none; a lone [] ends the group's heading)
+#   - names are cut to 40 bytes (about 20 to 40 characters); the list shows 1000 names at most; the file may be 64 KB at most
+#   - the menu draws a name as it is written (any language; the game's text font draws Latin letters best)
+#
+# Test before pushing: in Bin32\re4_tweaks\coop.ini [DEBUG] set SupportersUrl = C:/test/supporters.txt (a copy of this file)
+# and open the menu; empty SupportersUrl reads the real file.
+
+[Ko-fi]
+Example Name One
+Example Name Two
+Example Name Three
+
+[Apoia.se]
+Nome de Exemplo Um
+Nome de Exemplo Dois
